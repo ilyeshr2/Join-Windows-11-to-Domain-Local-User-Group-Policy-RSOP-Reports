@@ -332,7 +332,133 @@ To verify that our policies have been updated, open Server Manager and navigate 
 </p>
 
 
+Let's return to the Desktop2 virtual machine and open File Explorer. Right-click on This PC and select Properties. Click on Rename this PC (Advanced) → Change, update the current computer name to "Desktop2," and then click OK to apply the change. Finally, restart the system to complete the process.
+
+
+35. <p align="center">
+   <img src="media-lab5/35.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+
+After the restart, let's enable the Administrator account. Open File Explorer, right-click on This PC, and select Manage. In the Computer Management window, navigate to Local Users and Groups → Users. Right-click on Administrator, select Properties, and uncheck "Disable account". Then click Apply and OK to enable the account.
+
+
+36. <p align="center">
+   <img src="media-lab5/36.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+
+Right-click on the Administrator account again and select Set Password. Enter the desired password for the account and confirm it. Then click OK to apply the changes.
+
+After that, sign out of the PC and log into the administrator.
+
+37. <p align="center">
+   <img src="media-lab5/37.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+
+To remove the **User** login screen, follow these steps:
+
+1. Open **File Explorer** and right-click on **This PC**.
+2. Select **Properties** and then click on **Advanced system settings**.
+3. Under the **User Profiles** section, click **Settings**.
+4. Find and select **Desktop\User** from the list, then click **Delete** to remove the user profile.
+
+38. <p align="center">
+   <img src="media-lab5/38.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+Next, open Control Panel and go to View Network Status and Tasks. Click on Change adapter settings, then right-click on the Ethernet connection and select Properties.
+
+Double-click on Internet Protocol Version 4 (TCP/IPv4), and configure the static IP settings as follows:
+
+IP Address: 10.1.10.4
+Subnet Mask: 255.0.0.0
+Default Gateway: 10.1.10.1
+Preferred DNS Server: 10.1.10.2
+Alternate DNS Server: 10.1.10.1
+Click OK to apply the settings.
+
+39. <p align="center">
+   <img src="media-lab5/38.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+Next on our virtual machine, select “Devices” → “Network” → “Network settings” → and change “NAT” to “Host-only Adapter”.
+
+40. <p align="center">
+   <img src="media-lab5/40.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+Now lets open Command Prompt and ping our domain, Harrache.com
+
+41. <p align="center">
+   <img src="media-lab5/41.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+Now, let's add this PC to our domain by opening File Explorer, right-clicking on This PC, selecting Properties, then clicking on Rename this PC (Advanced), and finally selecting Change.
+
+42. <p align="center">
+   <img src="media-lab5/42.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+43. <p align="center">
+   <img src="media-lab5/43.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+
+Then, we can use our Helpdesk administrator account to join the domain. Afterward, restart the VirtualBox. Once restarted, check Active Directory Users and Computers → Computers under our Helpdesk account. You should see that Desktop2 has been successfully added to our domain. **Harrache.com**
+
+44. <p align="center">
+   <img src="media-lab5/44.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+
+Now when our PC is finish restarting, lets log in as Bob on our local user account Desktop2
+
+45. <p align="center">
+   <img src="media-lab5/45.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
 
 
 
+Finally, we’ll run some key command-line tools to ensure everything is functioning correctly. Using ping Harrache.com, we verify network connectivity with the domain controller. The ipconfig command confirms proper network configuration, and net use Bob /domain tests our ability to access domain resources with valid credentials. With these checks, we can confidently confirm that our setup is working as expected.
 
+46. <p align="center">
+   <img src="media-lab5/46.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+47. <p align="center">
+   <img src="media-lab5/46.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
+
+
+Congratulations! We have successfully joined Desktop2 to the domain as a local user on a Windows 10 PC, configured and analyzed policy settings, and explored Group Policy Management.
+
+For administration and troubleshooting, we utilized Command Line Tools (CMD) and generated Resultant Set of Policy (RSOP) reports to review the implemented policies.
+
+
+[Next Lab 6 : Common Active Directory Issues, CMD Commands, PC Offline]()
