@@ -13,7 +13,7 @@ Befor starting we will switch back to the Windows 11 Project machine and enable 
 Open File Explorer, right-click This PC, and select Manage. This will open Computer Management.
 
 1. <p align="center">
-   <img src="media-lab4/1.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/1.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -22,7 +22,7 @@ Expand Local Users and Groups, then select Users. Right-click on Administrator a
 The Account is disabled option is checked by default. Uncheck it, then select Apply and click OK.
 
 2. <p align="center">
-   <img src="media-lab4/2.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/2.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -30,7 +30,7 @@ The Account is disabled option is checked by default. Uncheck it, then select Ap
 Click on Administrator again and select Set Password → Proceed. Create a password, then click OK. A prompt will appear confirming that your password has been set.
 
 3. <p align="center">
-   <img src="media-lab4/3.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/3.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -40,7 +40,7 @@ Now that the Administrator account is enabled and the password is set, log into 
 
 
 4. <p align="center">
-   <img src="media-lab4/4.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/4.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -51,7 +51,7 @@ Before Downloading we are going to change the VM network because right now our V
 Shut down the Win11 VM completely, In VirtualBox, select Win11 > Settings > Network > Adapter 2.
 
 5. <p align="center">
-   <img src="media-lab4/7.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/7.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -59,7 +59,7 @@ Shut down the Win11 VM completely, In VirtualBox, select Win11 > Settings > Netw
 Check Enable Network Adapter and set Attached to: NAT. Click OK.
 
 6. <p align="center">
-   <img src="media-lab4/8.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/8.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -67,7 +67,7 @@ Check Enable Network Adapter and set Attached to: NAT. Click OK.
 Start the VM. Type "Optional" in the search bar at the bottom left and click on Add an optional feature, then select Add a feature.
 
 7. <p align="center">
-   <img src="media-lab4/5.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/5.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -86,13 +86,13 @@ Type "RSAT" in the search bar for a quicker search, then install the following 7
 Click **Install (7)**. Once the installation is complete, restart the virtual machine.
 
 8. <p align="center">
-   <img src="media-lab4/6.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/6.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
 
 9. <p align="center">
-   <img src="media-lab4/9.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/9.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -100,7 +100,7 @@ Click **Install (7)**. Once the installation is complete, restart the virtual ma
 Now that all of our administrative tools are installed, we can verify this by clicking the Windows icon at the bottom left and looking for Windows Administrative Tools.
 
 10. <p align="center">
-   <img src="media-lab4/10.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/10.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -108,12 +108,12 @@ Now that all of our administrative tools are installed, we can verify this by cl
 After the restart, open Internet Explorer and download Google Chrome from the web. Once Chrome is installed, download the TeamViewer Full Client 64-bit. We will be using TeamViewer in our upcoming homelabs.
 
 11. <p align="center">
-   <img src="media-lab4/11.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/11.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
 11.2. <p align="center">
-   <img src="media-lab4/11-2.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/11-2.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -125,7 +125,7 @@ Now lets switch to Our Win Server 2022 to create Our Help Desk account with the 
 Now, open "Active Directory Users and Computers," click on "View" at the top, and then select "Advanced Features" to enable advanced options in the interface.
 
 12. <p align="center">
-   <img src="media-lab4/12.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/12.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -133,7 +133,7 @@ Now, open "Active Directory Users and Computers," click on "View" at the top, an
  the "Harrache.com" domain, select "Users," then right-click on the "Administrator" account and choose "Copy." This will replicate the appropriate permissions from the Administrator account to the new Help Desk account, ensuring it has the necessary administrative permissions for tasks.
 
 13. <p align="center">
-   <img src="media-lab4/13.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/13.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -142,7 +142,7 @@ For the new Help Desk account, use "Helpdesk" as both the first name and last na
 Create a password for our helpdesk account. Then select “finish”.
 
 14. <p align="center">
-   <img src="media-lab4/14.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/14.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -150,7 +150,7 @@ Create a password for our helpdesk account. Then select “finish”.
 Now we can see that our Helpdesk account is part of the same groups as our Administrator account.
 
 15. <p align="center">
-   <img src="media-lab4/14.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/14.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -161,7 +161,7 @@ In our previous Lab we have added the VM to Harrache.com domain
 connect with Helpdesk
 
 16. <p align="center">
-   <img src="media-lab4/16.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/16.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -175,7 +175,7 @@ Follow this Lab to creat a Win11 VM and rename it [Lab 4 : Windows 11, Join Mach
 
 
 17. <p align="center">
-   <img src="media-lab4/17.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/17.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -187,7 +187,7 @@ Remember, we currently have three virtual machines running: Windows Server 2022,
 
 
 18. <p align="center">
-   <img src="media-lab4/18.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/18.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -195,7 +195,7 @@ Remember, we currently have three virtual machines running: Windows Server 2022,
 Let’s open Active Directory Users and Computers on the Windows 10 Helpdesk machine. Right-click on our domain Harrache.com, then select New → Organizational Unit. Name the first Organizational Unit HR. Repeat the process and create a second Organizational Unit, naming it IT. You should now have two OUs: HR and IT.
 
 19. <p align="center">
-   <img src="media-lab4/19.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/19.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -203,7 +203,7 @@ Let’s open Active Directory Users and Computers on the Windows 10 Helpdesk mac
 Next, let’s create a user in Active Directory. Right-click on Users under the domain, then select New → User. Name the user Bob (first and last name) and set the Logon Name to Bob. Make sure all the options are unchecked, then set a password for Bob and click Finish to complete the user creation.
 
 20. <p align="center">
-   <img src="media-lab4/20.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/20.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -211,7 +211,7 @@ Next, let’s create a user in Active Directory. Right-click on Users under the 
 Now, let's drag the newly created user Bob into the HR organizational unit (OU). When the prompt appears asking if you are sure, click Yes to confirm the action. This will successfully move Bob into the HR OU.
 
 21. <p align="center">
-   <img src="media-lab4/21.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/21.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -221,13 +221,13 @@ Next, move the 'Helpdesk' user into the IT OU. After completing this, you should
 Now, to locate the user 'Bob,' right-click on the domain Harrache.com and select 'Find.' In the 'Find' window, right-click on 'Users' and choose 'Properties.' Then, select 'Entire Directory' and type 'Bob' in the search box. Double-click on his name when it appears, and navigate to the 'Objects' tab to view his details.
 
 22. <p align="center">
-   <img src="media-lab4/22.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/22.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
 
 23. <p align="center">
-   <img src="media-lab4/23.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/23.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -237,7 +237,7 @@ In the Objects tab, you should see that Bob is part of the HR organizational uni
 
 
 24. <p align="center">
-   <img src="media-lab4/24.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/24.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -245,7 +245,7 @@ In the Objects tab, you should see that Bob is part of the HR organizational uni
 We can confirm this with Helpdesk.
 
 25. <p align="center">
-   <img src="media-lab4/25.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/25.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -254,7 +254,7 @@ We can confirm this with Helpdesk.
 Let's navigate to Group Policy Management in Server Manager using our Helpdesk account. From there, go to "Tools" and select "Group Policy Management."
 
 26. <p align="center">
-   <img src="media-lab4/26.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/26.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -263,7 +263,7 @@ Let's navigate to Group Policy Management in Server Manager using our Helpdesk a
 This will display the group policy for our domain controller. Select "Domains" → "Harrache.com" → "Default Domain", then click "Generate Report." Next, go to "Settings" and click "Show All" in the top-right corner.
 
 27. <p align="center">
-   <img src="media-lab4/27.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/27.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -273,7 +273,7 @@ This report offers a comprehensive view of various policies, including account p
 
 
 28. <p align="center">
-   <img src="media-lab4/28.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/28.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -281,7 +281,7 @@ This report offers a comprehensive view of various policies, including account p
 To modify this policy, right-click on "Default Domain Policy" and select "Edit."
 
 29. <p align="center">
-   <img src="media-lab4/29.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/29.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -290,7 +290,7 @@ To modify this policy, right-click on "Default Domain Policy" and select "Edit."
 Select "Policy," navigate to "Windows Settings," then to "Security Settings," and double-click on "Account Policies."
 
 30. <p align="center">
-   <img src="media-lab4/30.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/30.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -298,7 +298,7 @@ Select "Policy," navigate to "Windows Settings," then to "Security Settings," an
 Double-click "Account lockout duration," enable the "Define this policy setting" option, and set it to 1 minutes. Additionally, as a personal preference, you can modify the "Account lockout threshold" by double-clicking it and reducing the number of invalid logon attempts from 5 to 4.
 
 31. <p align="center">
-   <img src="media-lab4/31.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/31.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -306,7 +306,7 @@ Double-click "Account lockout duration," enable the "Define this policy setting"
 Now, let's configure some settings in the Password Policy tab. Adjust the Minimume password length to x chars.
 
 32. <p align="center">
-   <img src="media-lab4/32.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/32.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -316,7 +316,7 @@ After configuring the policies, let's enforce them by right-clicking on "Default
 
 
 33. <p align="center">
-   <img src="media-lab4/33.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/33.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
@@ -326,7 +326,7 @@ To verify that our policies have been updated, open Server Manager and navigate 
 
 
 34. <p align="center">
-   <img src="media-lab4/34.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
+   <img src="media-lab5/34.png" height="100%" width="100%" alt="Disk Sanitization Steps 1"/>
    <br />
    <br />
 </p>
